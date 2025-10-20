@@ -15,23 +15,15 @@
       },
       "oauth_client": [
         {
-          "client_id": "1045728109826-2jnrspaf30d1ngb8tfjfuc60i0m2o3u0.apps.googleusercontent.com",
+          "client_id": "1045728109826-8qmqg349ff673kliunl05s5c9dkf8rlo.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.droid.app.skaterTrader",
-            "certificate_hash": "906f7690a9a2415013271f613f2bc36fbf036f03"
+            "certificate_hash": "4ddd11716cb2dd9c34167581f030e05e337ec17e"
           }
         },
         {
-          "client_id": "1045728109826-a7lrg3ht9jvgtsk8314ibk221mpvbk2t.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.droid.app.skaterTrader",
-            "certificate_hash": "df5f13bad1e180f05baaefbf7d1ee2b9ef44ab9f"
-          }
-        },
-        {
-          "client_id": "1045728109826-p8fub8ovmq3s8rkkunod8qo9on96htvo.apps.googleusercontent.com",
+          "client_id": "1045728109826-bg59pkrpvom6oj9b0nt88m88f7obmmps.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.droid.app.skaterTrader",
@@ -57,7 +49,8 @@
             }
           ]
         }
-      }
+      },
+      "admob_app_id": "ca-app-pub-4810475836852520~4973682622"
     }
   ],
   "configuration_version": "1"
